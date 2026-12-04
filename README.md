@@ -5,6 +5,10 @@ A supervised machine learning project that estimates salary based on years of pr
 
 The model was developed and evaluated in Google Colab and integrated into an interactive Streamlit application.
 
+## Live Demo
+
+https://salary-prediction-linear-regression-mrk.streamlit.app/
+
 ## Project Objectives
 
 - Explore the relationship between experience and salary.
